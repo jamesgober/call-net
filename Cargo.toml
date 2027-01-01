@@ -1,0 +1,30 @@
+[package]
+name = "call-net"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "Apache-2.0 OR MIT"
+readme = "README.md"
+description = "Many requests at once over one TCP connection, answered in any order. Bytes in, bytes out, no dependencies."
+keywords = ["rpc", "tcp", "multiplex", "server", "client"]
+categories = ["network-programming"]
+homepage = "https://github.com/jamesgober/call-net"
+repository = "https://github.com/jamesgober/call-net"
+authors = ["James Gober <me@jamesgober.com>"]
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "deny"
+unused_must_use = "deny"
+unused_results = "deny"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+indexing_slicing = "deny"
+arithmetic_side_effects = "deny"
+todo = "deny"
+dbg_macro = "deny"
+print_stdout = "deny"
+print_stderr = "deny"
